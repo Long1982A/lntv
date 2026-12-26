@@ -67,5 +67,5 @@
 - gh-proxy.com：`https://gh-proxy.com/https://raw.githubusercontent.com/Long1982A/lntv/refs/heads/main/辽宁移动.txt`
 - ghproxy.net：`https://ghproxy.net/https://raw.githubusercontent.com/Long1982A/lntv/refs/heads/main/辽宁移动.txt`
 - gh-proxy.org：`https://gh-proxy.org/https://raw.githubusercontent.com/Long1982A/lntv/refs/heads/main/辽宁移动.txt`
-- 
+  
 
